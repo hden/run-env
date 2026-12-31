@@ -25,7 +25,7 @@ RUN lein native-image
 LABEL repository="https://github.com/hden/run-env"
 LABEL maintainer="Haokang Den <haokang.den@gmail.com>"
 
-FROM gcr.io/cloud-builders/gcloud-slim@sha256:269f44cea4a7569ced5286c2d60adb18228a07d298f3577806b06da7e2b64c9e
+FROM gcr.io/cloud-builders/gcloud-slim@sha256:cd2f0ed11a3fe4ae5ec0b9079d14c61bab7703e72718dbf6e48021cc91759008
 ENV ARTIFACT_VERSION=0.1.0-SNAPSHOT
 
 RUN set -eux && \
